@@ -1,7 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { ExternalLink, TrendingUp, Users, DollarSign } from "lucide-react";
-import spacesLogo from "@/assets/spaces-logo.png";
 import spaceHeroBg from "@/assets/space-hero-bg.jpg";
 
 export const Hero = () => {
@@ -29,11 +28,9 @@ export const Hero = () => {
       <div className="relative z-20 text-center px-4 max-w-6xl mx-auto">
         {/* Logo */}
         <div className="flex justify-center mb-8">
-          <img 
-            src={spacesLogo} 
-            alt="$SPACES Logo" 
-            className="w-24 h-24 animate-float"
-          />
+          <div className="w-24 h-24 flex items-center justify-center text-6xl font-black text-cosmic-glow bg-cosmic-gradient bg-clip-text text-transparent animate-float border-2 border-space-purple/50 rounded-2xl backdrop-blur-sm">
+            X
+          </div>
         </div>
 
         {/* Main title */}

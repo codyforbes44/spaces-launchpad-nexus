@@ -1,5 +1,4 @@
 import { ExternalLink, Rocket } from "lucide-react";
-import spacesLogo from "@/assets/spaces-logo.png";
 
 export const Footer = () => {
   const links = [
@@ -15,11 +14,9 @@ export const Footer = () => {
           {/* Logo and Description */}
           <div className="text-center md:text-left">
             <div className="flex items-center justify-center md:justify-start gap-3 mb-4">
-              <img 
-                src={spacesLogo} 
-                alt="$SPACES Logo" 
-                className="w-12 h-12"
-              />
+              <div className="w-12 h-12 flex items-center justify-center text-2xl font-black text-cosmic-glow bg-cosmic-gradient bg-clip-text text-transparent border border-space-purple/50 rounded-lg backdrop-blur-sm">
+                X
+              </div>
               <div>
                 <h3 className="text-2xl font-bold text-cosmic-glow">$SPACES</h3>
                 <p className="text-sm text-muted-foreground">To infinity and beyond</p>
